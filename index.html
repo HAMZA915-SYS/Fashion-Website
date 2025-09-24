@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SellShop Navbar Partition</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- OwlCarousel CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+    />
+     <script src="https://kit.fontawesome.com/55e0a9c0ba.js" crossorigin="anonymous"></script>
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  </head>
+  <body>
+<div id="loader-wrapper">
+  <div class="loader"></div>
+</div>
+    <!-- Back to top button -->
+<a id="button"><i class="fa-solid fa-angle-up"></i></a>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container-fluid">
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">
+          <i class="fas fa-store"></i> SELL<span class="text-dark">SHOP</span>
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarContent"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Content -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <!-- Center Menu -->
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">HOME</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="#">SHOP</a>
+     
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">BLOG</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+          </ul>
+
+          <!-- Search Bar -->
+          <form class="d-flex navbar-search me-3">
+            <input type="text" placeholder="Search within these results..." />
+          </form>
+
+         
+        </div>
+      </div>
+    </nav>
+
+    <header >
+      <div class="owl-carousel owl-theme">
+        <div class="item">
+          <img src="assets/1.webp" alt="images not found" class="slide-img" />
+          <div class="cover">
+            <div class="container">
+              <div class="header-content text-center">
+                <h2 class="slide-text">Teimagine Digital Experience with</h2>
+                <h1 class="slide-text">Start-ups and solutions</h1>
+                <h4 class="slide-text btn">
+                  We help entrepreneurs, start-ups and enterprises shape their
+                  ideas into products
+                </h4>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="assets/2.webp" alt="images not found" class="slide-img" />
+          <div class="cover">
+            <div class="container">
+              <div class="header-content text-center">
+                <h2 class="slide-text">Reimagine Digital Experience with</h2>
+                <h1 class="slide-text">Intelligent solutions</h1>
+                <h4 class="slide-text">
+                  We help entrepreneurs, start-ups and enterprises shape their
+                  ideas into products
+                </h4>
+              </div>
+            </div>
+          </div>
+        </div>
+       
+      </div>
+    </header>
+    <div data-aos="fade-up" class="section-second mt-5">
+      <section class="collection-section">
+        <!-- Left Image -->
+        <div class="img-box">
+          <img
+            src="assets/section img1.webp"
+            width="100px"
+            alt="Men's Collection"
+          />
+        </div>
+
+        <!-- Right Text -->
+        <div class="text-box">
+          <h2>Men’s Collection 2021</h2>
+          <p>
+            There are many variations of passages of Lorem Ipsum available but
+            the majority have suffered alteration in some form.
+          </p>
+          <a href="#" class="shop-link">SHOP NOW →</a>
+        </div>
+      </section>
+      <section class="collection-section cs2">
+        <!-- Left Image -->
+        <div class="img-box">
+          <img src="assets/section img2.webp" alt="Men's Collection" />
+        </div>
+
+        <!-- Right Text -->
+        <div class="text-box">
+          <h2>Men’s Collection 2021</h2>
+          <p>
+            There are many variations of passages of Lorem Ipsum available but
+            the majority have suffered alteration in some form.
+          </p>
+          <a href="#" class="shop-link">SHOP NOW →</a>
+        </div>
+      </section>
+      <section class="collection-section">
+        <!-- Left Image -->
+        <div class="img-box">
+          <img src="assets/section img3.webp" alt="Men's Collection" />
+        </div>
+        <!-- Right Text -->
+        <div class="text-box">
+          <h2>Men’s Collection 2021</h2>
+          <p>
+            There are many variations of passages of Lorem Ipsum available but
+            the majority have suffered alteration in some form.
+          </p>
+          <a href="#" class="shop-link">SHOP NOW →</a>
+        </div>
+      </section>
+    </div>
+
+    <div data-aos="fade-right" class="featured-products ">
+
+      <center>
+
+        <h1>Feature Products</h1>
+      </center>
+       <div class="product-container">
+    <!-- First 4 visible products -->
+    <div class="product-card">
+      <img src="assets/fp1.webp" alt="Product 1" />
+      <div class="icons">
+        <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        <a href="#"><i class="fas fa-eye"></i></a>
+        <a href="#"><i class="fas fa-heart"></i></a>
+      </div>
+      <h3>Product 1</h3>
+      <p>$29.99</p>
+    </div>
+
+    <div class="product-card">
+      <img src="assets/fp2.webp" alt="Product 2" />
+      <div class="icons">
+        <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        <a href="#"><i class="fas fa-eye"></i></a>
+        <a href="#"><i class="fas fa-heart"></i></a>
+      </div>
+      <h3>Product 2</h3>
+      <p>$49.99</p>
+    </div>
+
+    <div class="product-card">
+      <img src="assets/fp3.webp" alt="Product 3" />
+      <div class="icons">
+        <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        <a href="#"><i class="fas fa-eye"></i></a>
+        <a href="#"><i class="fas fa-heart"></i></a>
+      </div>
+      <h3>Product 3</h3>
+      <p>$59.99</p>
+    </div>
+
+    <div class="product-card">
+      <img src="assets/fp4.webp" alt="Product 4" />
+      <div class="icons">
+        <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        <a href="#"><i class="fas fa-eye"></i></a>
+        <a href="#"><i class="fas fa-heart"></i></a>
+      </div>
+      <h3>Product 4</h3>
+      <p>$65.20</p>
+    </div>
+
+    <!-- Next 4 hidden products -->
+    <div class="product-card hidden">
+      <img src="assets/fp5.webp" alt="Product 5" />
+      <div class="icons">
+        <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        <a href="#"><i class="fas fa-eye"></i></a>
+        <a href="#"><i class="fas fa-heart"></i></a>
+      </div>
+      <h3>Product 5</h3>
+      <p>$72.99</p>
+    </div>
+
+    <div class="product-card hidden">
+      <img src="assets/fp6.webp" alt="Product 6" />
+      <div class="icons">
+        <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        <a href="#"><i class="fas fa-eye"></i></a>
+        <a href="#"><i class="fas fa-heart"></i></a>
+      </div>
+      <h3>Product 6</h3>
+      <p>$88.50</p>
+    </div>
+
+    <div class="product-card hidden">
+      <img src="assets/fp7.webp" alt="Product 7" />
+      <div class="icons">
+        <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        <a href="#"><i class="fas fa-eye"></i></a>
+        <a href="#"><i class="fas fa-heart"></i></a>
+      </div>
+      <h3>Product 7</h3>
+      <p>$99.99</p>
+    </div>
+
+    <div class="product-card hidden">
+      <img src="assets/fp8.webp" alt="Product 8" />
+      <div class="icons">
+        <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        <a href="#"><i class="fas fa-eye"></i></a>
+        <a href="#"><i class="fas fa-heart"></i></a>
+      </div>
+      <h3>Product 8</h3>
+      <p>$120.00</p>
+    </div>
+  </div>
+    </div>
+
+  <div class="load-more-container">
+    <button class="load-more-btn" id="loadMore">Load More</button>
+  </div>
+
+  <div data-aos="zoom-in" class="sale-section container">
+
+  <!-- Left thumbnails -->
+  <div class="thumbnails ">
+    <img src="assets/section img2.webp" onclick="changeImage(this)">
+    <img src="assets/section img3.webp" onclick="changeImage(this)">
+  </div>
+
+  <!-- Main image -->
+  <div class="main-image">
+    <img id="mainProduct" src="assets/section img2.webp">
+  </div>
+
+  <!-- Product details -->
+  <div class="product-details">
+    <h2>THE MAKER USC DRESS</h2>
+    <p>
+      <span class="price">$569.00</span>
+      <span class="old-price">$669.00</span>
+    </p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
+
+    <p><b>SIZE:</b> SL, ML, XL</p>
+    <p><b>COLOR:</b> Red, Green, Blue</p>
+    <p><b>BRAND:</b> Crazy Fashion</p>
+    <p><b>CATEGORY:</b> Fashion Men’s</p>
+
+    <div class="countdown">
+      <div><span id="days">00</span><br>DAYS</div>
+      <div><span id="hours">00</span><br>HRS</div>
+      <div><span id="minutes">00</span><br>MINS</div>
+      <div><span id="seconds">00</span><br>SECS</div>
+    </div>
+  </div>
+</div>
+
+<!-- Our Service Section -->
+<div  data-aos="zoom-in-up" class="services">
+  <h2 class="service-title">Our Service</h2>
+  <div class="service-container">
+    
+    <!-- Service Box -->
+    <div class="service-box">
+      <div class="icon"><i class="fa-solid fa-truck"></i></div>
+      <h3>HOME DELIVERY</h3>
+      <p>Contrary to popular belief, Lorem Ipsum is not simply random text.</p>
+    </div>
+
+    <div class="service-box">
+      <div class="icon"><i class="fa-solid fa-lock"></i></div>
+      <h3>PAYMENT SECURED</h3>
+      <p>Contrary to popular belief, Lorem Ipsum is not simply random text.</p>
+    </div>
+
+    <div class="service-box">
+      <div class="icon"><i class="fa-solid fa-rotate-right"></i></div>
+      <h3>30 DAYS MONEY BACK</h3>
+      <p>Contrary to popular belief, Lorem Ipsum is not simply random text.</p>
+    </div>
+
+  </div>
+</div>
+
+<div  data-aos="zoom-in-right" class="blogs">
+
+  <center>
+
+  <h2>
+      Latest Blogs
+  </h2>
+  </center>
+
+  <div class="blog-container container" id="blogContainer">
+    <!-- Blog Cards -->
+    <div class="blog-card">
+      <img src="assets/blog1.webp" alt="Blog 1">
+      <div class="blog-content">
+        <div class="blog-meta">By Admin | Jun 25, 2021</div>
+        <h3>Fashion Style Fine Arts Drawing</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio...</p>
+        <a href="#" class="read-more">READ MORE</a>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="assets/blog2.webp" alt="Blog 2">
+      <div class="blog-content">
+        <div class="blog-meta">By Admin | Jun 15, 2021</div>
+        <h3>Women’s Fashion Style 2021</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio...</p>
+        <a href="#" class="read-more">READ MORE</a>
+      </div>
+    </div>
+
+    <div class="blog-card">
+      <img src="assets/blog3.webp" alt="Blog 3">
+      <div class="blog-content">
+        <div class="blog-meta">By Admin | Jun 22, 2021</div>
+        <h3>Women’s Winter Fashion Style</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio...</p>
+        <a href="#" class="read-more">READ MORE</a>
+      </div>
+    </div>
+
+    <!-- Hidden Blogs -->
+    <div class="blog-card hidden">
+      <img src="assets/blog1.webp" alt="Blog 4">
+      <div class="blog-content">
+        <div class="blog-meta">By Admin | Jul 1, 2021</div>
+        <h3>Street Style Summer 2021</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio...</p>
+        <a href="#" class="read-more">READ MORE</a>
+      </div>
+    </div>
+
+    <div class="blog-card hidden">
+      <img src="assets/blog2.webp" alt="Blog 5">
+      <div class="blog-content">
+        <div class="blog-meta">By Admin | Jul 5, 2021</div>
+        <h3>Men’s Fashion Trends</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio...</p>
+        <a href="#" class="read-more">READ MORE</a>
+      </div>
+    </div>
+
+    <div class="blog-card hidden">
+      <img src="assets/blog3.webp" alt="Blog 6">
+      <div class="blog-content">
+        <div class="blog-meta">By Admin | Jul 10, 2021</div>
+        <h3>Casual Wear Inspiration</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio...</p>
+        <a href="#" class="read-more">READ MORE</a>
+      </div>
+    </div>
+  </div>
+<div class="load-more-container">
+  <button class="load-more " id="loadMoreBlogs">Load More Blogs</button>
+
+</div>
+</div>
+<div class="footer-one">
+<div class="footer-icons">
+  <i class="fa-brands fa-facebook-f"></i>
+  <i class="fa-brands fa-twitter"></i>
+  <i class="fa-brands fa-instagram"></i>
+  <i class="fa-brands fa-linkedin-in"></i>
+  <i class="fa-brands fa-pinterest-p"></i>
+
+</div>
+<div class="input-field">
+  <input type="text" placeholder="Enter your email"/>
+  <button class="subscribe-btn">Subscribe</button>
+</div>
+  
+</div>
+<!-- Footer -->
+<footer class="bg-body-tertiary text-center">
+  <!-- Grid container -->
+  <div class="container p-4">
+   
+
+  
+
+    <!-- Section: Links -->
+    <section class="">
+      <!--Grid row-->
+      <div class="row ">
+        <!--Grid column-->
+        <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+          <h5 class="text-uppercase">CONTACT US</h5>
+
+          <ul class="list-unstyled mb-0">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <a class="text-body" href="#!">123 Street Name, City</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <a class="text-body" href="#!">+1 234 567 890</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <a class="text-body" href="#!">info@example.com</a>
+            </li>
+           
+          </ul>
+        </div>
+        <!--Grid column-->
+
+        <!--Grid column-->
+        <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+          <h5 class="text-uppercase">MY ACCOUNT</h5>
+
+          <ul class="list-unstyled mb-0">
+            <li>
+              <a class="text-body" href="#!">MY ACCOUNT</a>
+            </li>
+            <li>
+              <a class="text-body" href="#!">MY WISHLIST</a>
+            </li>
+            <li>
+              <a class="text-body" href="#!">MY CART</a>
+            </li>
+            <li>
+              <a class="text-body" href="#!">SIGN IN</a>
+            </li>
+          </ul>
+        </div>
+        <!--Grid column-->
+
+        <!--Grid column-->
+        <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+          <h5 class="text-uppercase">SHIPPING</h5>
+
+          <ul class="list-unstyled mb-0">
+            <li>
+              <a class="text-body" href="#!">NEW PRODUCT</a>
+            </li>
+            <li>
+              <a class="text-body" href="#!"> TOP SELLERS</a>
+            </li>
+            <li>
+              <a class="text-body" href="#!"> MANUFACTURERS</a>
+            </li>
+            <li>
+              <a class="text-body" href="#!"> SUPPLIERS</a>
+            </li>
+          </ul>
+        </div>
+        <!--Grid column-->
+
+      
+                <!--Grid column-->
+        <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+          
+       
+        
+
+          <div class="list-unstyled mb-0 d-flex flex-wrap gap-2">
+           <img src="assets/f1.webp" alt=""/>
+           <img src="assets/f2.webp" alt=""/>
+           <img src="assets/f3.webp" alt=""/>
+           <img src="assets/f4.webp" alt="">
+           <img src="assets/f5.webp" alt=""/>
+           <img src="assets/f6.webp" alt=""/>
+          </div>
+        </div>
+        <!--Grid column-->
+
+      </div>
+      <!--Grid row-->
+    </section>
+    <!-- Section: Links -->
+  </div>
+  <!-- Grid container -->
+
+ 
+</footer>
+<!-- Footer -->
+
+
+
+ 
+
+  
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- OwlCarousel JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+
+  AOS.init();
+
+     window.addEventListener("load", function () {
+    const loaderWrapper = document.getElementById("loader-wrapper");
+    const content = document.getElementById("content");
+
+    // Add fade out effect
+    loaderWrapper.classList.add("fade-out");
+
+    // After animation, show content
+    setTimeout(() => {
+      loaderWrapper.style.display = "none";
+      content.style.display = "block";
+    }, 1000); // 1s = match with CSS transition
+  });
+      // Initialize OwlCarousel
+
+      $(".owl-carousel").owlCarousel({
+        loop: true,
+        margin: 0,
+        dots: false,
+        nav: true,
+        autoplay: true,
+        autoplayTimeout: 2000, // 2 sec auto slide
+        animateOut: "fadeOut",
+        items: 1,
+      });
+
+      // Slide change event → animate text & image
+      $(".owl-carousel").on("changed.owl.carousel", function (event) {
+        let currentItem = $(".owl-item").eq(event.item.index);
+
+        // Image animation
+        currentItem
+          .find(".slide-img")
+          .removeClass("animate__animated animate__fadeInLeft")
+          .addClass("animate__animated animate__fadeInLeft");
+
+        // Text animation
+        currentItem
+          .find(".slide-text")
+          .removeClass("animate__animated animate__fadeInDown")
+          .addClass("animate__animated animate__fadeInDown");
+      });
+
+        const loadMoreBtn = document.getElementById("loadMore");
+    const hiddenCards = document.querySelectorAll(".product-card.hidden");
+
+    loadMoreBtn.addEventListener("click", () => {
+      hiddenCards.forEach(card => card.classList.remove("hidden"));
+      loadMoreBtn.style.display = "none"; // hide button after loading
+    });
+
+      // Change main image on thumbnail click
+  function changeImage(img) {
+    document.getElementById("mainProduct").src = img.src;
+  }
+
+  // Countdown timer (set target date)
+  const countDownDate = new Date("Sep 30, 2025 23:59:59").getTime();
+
+  setInterval(function() {
+    const now = new Date().getTime();
+    const distance = countDownDate - now;
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("days").innerText = days;
+    document.getElementById("hours").innerText = hours;
+    document.getElementById("minutes").innerText = minutes;
+    document.getElementById("seconds").innerText = seconds;
+  }, 1000);
+
+  var btn = $('#button');
+
+$(window).scroll(function() {
+  if ($(window).scrollTop() > 300) {
+    btn.addClass('show');
+  } else {
+    btn.removeClass('show');
+  }
+});
+
+btn.on('click', function(e) {
+  e.preventDefault();
+  $('html, body').animate({scrollTop:0}, '300');
+});
+
+const loadMoreBlogsBtn = document.getElementById("loadMoreBlogs");
+const hiddenBlogs = document.querySelectorAll(".blog-card.hidden");
+
+loadMoreBlogsBtn.addEventListener("click", () => {
+  hiddenBlogs.forEach(blog => blog.classList.remove("hidden"));
+  loadMoreBlogsBtn.style.display = "none"; // Button hide after all blogs shown
+});
+
+    </script>
+
+  </body>
+</html>
